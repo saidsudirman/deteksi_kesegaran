@@ -325,10 +325,6 @@
 
             <div class="sidebar-label">PENGATURAN</div>
 
-            <a href="#">
-                <i class="fas fa-cog"></i>
-                <span>Pengaturan</span>
-            </a>
 
             <a href="{{ route('profile.edit') }}"
                 class="{{ request()->routeIs('profile.*') ? 'active' : '' }}">
